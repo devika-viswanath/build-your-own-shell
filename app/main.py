@@ -5,7 +5,8 @@ def main():
     # TODO: Uncomment the code below to pass the first stage
     
     while True:
-        sys.stdout.write("$ ")
+        command = input("$ ")
+
 
      	# Wait for user input
         command = input()
